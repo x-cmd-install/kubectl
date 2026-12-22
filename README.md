@@ -14,12 +14,12 @@ x install kubectl
 
 ## Code insight
 
-Total: **282,544** lines of code across **517** files in the top 5 languages.
+Total: **282,552** lines of code across **517** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 163,642 | 0 | 0 | 11 |
-| Go | 117,108 | 12,169 | 12,370 | 439 |
+| Go | 117,116 | 12,170 | 12,371 | 439 |
 | Yaml | 1,662 | 44 | 7 | 63 |
 | Python | 69 | 19 | 17 | 1 |
 | Sh | 61 | 51 | 16 | 3 |
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,385 · **Forks**: 1,018 · **Open issues**: 1,546 · **Contributors**: 1,051
+- **Stars**: 3,385 · **Forks**: 1,018 · **Open issues**: 1,547 · **Contributors**: 1,051
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 1436 · **Open issues**: 110 · **Commits**: 4475
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 1436 · **Open issues**: 111 · **Commits**: 4477
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 6 | 10 | 17 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 23 | 13 | 40 |
-| 90d | 2026-09-22 | 0 | 0 | 0 | 26 | 15 | 90 |
-| last180d | 2026-06-24 | 0 | 0 | 0 | 47 | 20 | 163 |
-| 360d | 2025-12-26 | 0 | 0 | 0 | 80 | 22 | 339 |
-| last720d | 2024-12-31 | 0 | 0 | 0 | 172 | 28 | 811 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 6 | 11 | 17 |
+| last60d | 2026-10-23 | 0 | 0 | 0 | 23 | 14 | 41 |
+| 90d | 2026-09-23 | 0 | 0 | 0 | 25 | 16 | 91 |
+| last180d | 2026-06-25 | 0 | 0 | 0 | 47 | 21 | 164 |
+| 360d | 2025-12-27 | 0 | 0 | 0 | 80 | 23 | 340 |
+| last720d | 2025-01-01 | 0 | 0 | 0 | 170 | 29 | 813 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for kubectl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:27:38Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:42:38Z._
