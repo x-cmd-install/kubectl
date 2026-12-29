@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,387 · **Forks**: 1,020 · **Open issues**: 1,558 · **Contributors**: 1,052
+- **Stars**: 3,387 · **Forks**: 1,019 · **Open issues**: 1,559 · **Contributors**: 1,052
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 1437 · **Open issues**: 121 · **Commits**: 4483
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 1437 · **Open issues**: 122 · **Commits**: 4483
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 5 | 21 | 19 |
-| last60d | 2026-10-29 | 0 | 0 | 0 | 22 | 23 | 35 |
-| 90d | 2026-09-29 | 0 | 0 | 0 | 26 | 26 | 81 |
-| last180d | 2026-07-01 | 0 | 0 | 0 | 47 | 30 | 165 |
-| 360d | 2026-01-02 | 0 | 0 | 0 | 80 | 33 | 343 |
-| last720d | 2025-01-07 | 0 | 0 | 0 | 169 | 39 | 819 |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 4 | 22 | 19 |
+| last60d | 2026-10-30 | 0 | 0 | 0 | 22 | 24 | 35 |
+| 90d | 2026-09-30 | 0 | 0 | 0 | 25 | 26 | 81 |
+| last180d | 2026-07-02 | 0 | 0 | 0 | 47 | 31 | 165 |
+| 360d | 2026-01-03 | 0 | 0 | 0 | 80 | 34 | 343 |
+| last720d | 2025-01-08 | 0 | 0 | 0 | 169 | 40 | 819 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for kubectl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:10:57Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:08:14Z._
